@@ -15,7 +15,8 @@ const markets = {
 }
 
 // Subgraph URL for cross-chain data (mainnet)
-const SUBGRAPH_URL = "https://gateway.thegraph.com/api/ec3c486fdf812d738f213e11fd58da08/subgraphs/id/J3Dm75mJzp4h6dc3zVoxTyHPPzF79tizYFsAzivUBcss"
+// NOTE: Replace [api-key] with actual API key in production
+const SUBGRAPH_URL = "https://gateway.thegraph.com/api/[api-key]/subgraphs/id/J3Dm75mJzp4h6dc3zVoxTyHPPzF79tizYFsAzivUBcss"
 
 // Chain ID mapping
 const CHAIN_IDS = {
